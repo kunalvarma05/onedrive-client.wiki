@@ -1,5 +1,10 @@
 Table of Contents
 =================
+## Getting Started
+- [[Getting Started And Installation]]
+- [[Initializing]]
+
+### Examples
 - [[Working with Drives]]
 - [[Fetch Item]]
 - [Fetch Children of a folder](Fetch Folder Items)
