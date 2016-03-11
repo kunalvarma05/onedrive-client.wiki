@@ -22,3 +22,9 @@ $createdFile = $client->uploadFile($file, "hello.txt");
 $file = "helloworld.txt";
 $createdFile = $client->uploadFile($file, "hello.txt", $folderID);
 ```
+
+#### Upload file from URL
+```php
+$url = "http://example.com/hello-world.txt";
+$createdFile = $client->uploadFromUrl($url, "hello.txt", $parentFolderID);
+```
